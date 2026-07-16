@@ -1,0 +1,16 @@
+# Datasets & large model files (do NOT commit these)
+data/
+*.dat
+*.dat.bz2
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Colab / OS
+.DS_Store
+.env
