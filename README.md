@@ -32,19 +32,6 @@ Trained on **KDEF (Karolinska Directed Emotional Faces)**, 7 emotion classes:
 Full per-class precision/recall/F1 and the confusion matrix are generated at the end of the notebook
 (`results/confusion_matrix.png` — add the exported image here after running it).
 
-## Project structure
-
-```
-.
-├── notebook/
-│   └── facial_expression_recognition.ipynb
-├── results/
-│   └── confusion_matrix.png        # exported from the notebook
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
 ## Setup & usage
 
 ```bash
